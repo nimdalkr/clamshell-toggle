@@ -30,8 +30,10 @@ xcode-select --install
 
 ## 소스에서 설치
 
+[최신 GitHub 릴리스](https://github.com/nimdalkr/clamshell-toggle/releases/latest)에서 릴리스 태그를 확인하세요. GitHub 릴리스는 소스 코드 압축 파일을 제공합니다. 아래 명령은 `v1.0.1` 소스를 내려받아 현재 Mac에서 앱을 빌드합니다.
+
 ```sh
-git clone https://github.com/nimdalkr/clamshell-toggle.git
+git clone --branch v1.0.1 --depth 1 https://github.com/nimdalkr/clamshell-toggle.git
 cd clamshell-toggle
 ./scripts/build-install.sh
 ```
